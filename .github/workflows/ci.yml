@@ -115,7 +115,7 @@ jobs:
         with:
           # The pnpm version comes from packageManager; the action ignores working-directory
           package_json_file: pwa/package.json
-      - uses: actions/setup-node@v5
+      - uses: actions/setup-node@v7
         with:
           node-version: lts/*
           cache: pnpm
