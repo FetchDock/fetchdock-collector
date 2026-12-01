@@ -111,7 +111,7 @@ jobs:
         working-directory: pwa
     steps:
       - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           # The pnpm version comes from packageManager; the action ignores working-directory
           package_json_file: pwa/package.json
